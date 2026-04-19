@@ -1,0 +1,2 @@
+Алексей|Java,2020,500;Spring,2022,300;SQL,2010,250;Clean Code,2008,450;Design,2012,280
+Мария|Effective Java,2017,412;Kotlin,2018,350;Modern JS,2020,300;Docker,2023,200;Kubernetes,2022,450
